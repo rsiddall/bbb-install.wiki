@@ -1,0 +1,3 @@
+Welcome to the bbb-install wiki!
+
+The scripts in this repository automate the installation of BigBlueButton (BBB). an open source web conferencing system. There are separate scripts for installing the standard release of BBB and for adding the development tools necessary for creating custom and extended versions of BBB. The steps to produce the version of ffmpeg recommended for use with BBB are also in a separate script. Potentially this could be used to build a Debian package of ffmpeg that can be installed prior to running the bbb-install script.
