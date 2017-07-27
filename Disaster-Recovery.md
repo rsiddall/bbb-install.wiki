@@ -83,9 +83,9 @@
 
 1. Install duply so you can restore our duplicity backups from Amazon S3
 
-  ````shell
-  sudo apt-get install -y duply
-  ````
+   ````shell
+   sudo apt-get install -y duply
+   ````
 
 1. Create a duply profile called 'bbb', and then overwrite it with your saved version
 
@@ -116,9 +116,9 @@
 
 1. Start our customized BBB
 
-  ````shell
-  sudo bbb-conf --clean
-  ````
+   ````shell
+   sudo bbb-conf --clean
+   ````
 
 1. Check for correct operation:
 
