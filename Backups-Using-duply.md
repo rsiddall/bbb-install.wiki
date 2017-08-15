@@ -22,11 +22,10 @@ The items to be backed up are listed in the "exclude" file in the duply profile.
 and /etc/duply/bbb/exclude should contain:
 
 ````
-AWS_ACCESS_KEY_ID="IAM_USER_ACCESS_KEY_ID"
-AWS_SECRET_ACCESS_KEY="IAM_USER_SECRET_ACCESS_KEY"
-
-# The S3 destination followed by bucket name
+# The S3 destination followed by bucket name, and AWS credentials
 TARGET="s3://s3.amazonaws.com/example.com/"
+TARGET_USER="IAM_USER_ACCESS_KEY_ID"
+TARGET_PASS="IAM_USER_SECRET_ACCESS_KEY"
 
 # Your GPG key
 GPG_KEY=YOUR_GPG_KEY
