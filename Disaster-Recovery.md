@@ -109,7 +109,7 @@
    ./dev-bbb-install -b https://username@bitbucket.org/someproject/bbb-server.git
    ````
 
-1. Restore the most recent version of our custom BBB installation
+1. Restore the most recent version of our custom BBB installation. (duply sets files to be owned by the same user and group as on the original system, even if the UID and GID of those users have changed.  So, restore has to be done after the users have been created on the new system during initial setup or by installing the BBB packages.)
 
    ````shell
    sudo duply bbb restore /home/ubuntu/dev 1d
