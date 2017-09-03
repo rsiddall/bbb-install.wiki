@@ -93,6 +93,7 @@
    sudo mkdir /etc/duply # To get profiles in /etc/duply and not ~/.duply
    sudo duply bbb create
    sudo scp -pr me@remoteserver:/path/to/profile /etc/duply/bbb
+   sudo duply bbb status # Check validity and ability to access backups
    ````
 
 1. Install the daily backup cron job only if you want to update the S3 backup bucket from this server.  Only one server should be updating this bucket, so disable it on any existing servers when enabling it on this server.
