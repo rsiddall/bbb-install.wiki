@@ -51,4 +51,19 @@ SOURCE=/
 
 These definitions can be interleaved with the comments in the generated file.
 
+The /etc/duply/bbb/conf file can be created by entering
+
+````
+sudo mkdir /etc/duply
+sudo duply bbb create
+````
+
+After editing the files, check for validity using
+
+````
+sudo duply bbb status
+````
+
+and then back up /etc/duply/bbb
+
 (Note that you could use multiple duply profiles with differing retention schemes, performing full backups less often on items that do not change often, such as the custom code, and more frequently on meeting recordings.)
